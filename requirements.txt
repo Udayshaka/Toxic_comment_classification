@@ -4,3 +4,4 @@ tensorflow==2.22.0
 scikit-learn==1.9.1
 numpy==2.5.5
 nltk==3.10.4
+huggingface_hub
