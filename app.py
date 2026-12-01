@@ -36,7 +36,7 @@ st.write(
 # ---------------------------------
 
 # CHANGE THIS TO YOUR HUGGING FACE USERNAME
-REPO_ID = "YOUR_USERNAME/toxic-comment-classification-models"
+REPO_ID = "shakauday2005/toxic-comment-classification-models"
 
 MAX_LEN = 200
 
